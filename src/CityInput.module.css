@@ -1,0 +1,44 @@
+.box {
+    position: relative;
+    width: 500px;
+  }
+  
+  .ghostLayer,.input {
+    width: 100%;
+    padding: 14px 14px;
+    font-size: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+  }
+  
+  .ghostLayer {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: transparent;
+    pointer-events: none;
+    overflow: hidden;
+    border: 2px solid transparent;
+  }
+  
+  .typedPart {
+    color: transparent;
+  }
+  
+  .hintPart {
+    color: #CB7087;
+  }
+  
+  .input {
+    position: relative;
+    background: transparent;
+    border: 2px solid #5D866C;
+    color: #222;
+    outline: none;
+    box-shadow     : #222 0px 7px 29px 0px;
+
+  }
+  
+  .input:focus {
+    border-color: #b56576;
+  }
