@@ -1,7 +1,7 @@
 import React from "react";
 import styles from "./CityInput.module.css";
 
-function CityInput({ typeCity, suggestion, onChange, onKeyDown }) {
+function CityInput({ typeCity, suggestion, onChange, onKeyDown ,onSearchClick, }) {
   const remainingText =
     typeCity && suggestion.startsWith(typeCity) ? suggestion.slice(typeCity.length) : "";
 
@@ -20,6 +20,15 @@ function CityInput({ typeCity, suggestion, onChange, onKeyDown }) {
         onKeyDown={onKeyDown}
         placeholder="Search Your City..."
       />
+
+<button
+        type="button"
+        className={styles.searchBtn}
+        onClick={onSearchClick}
+        aria-label="Apply city suggestion"
+      >
+        🔍
+      </button>
     </div>
   );
 }

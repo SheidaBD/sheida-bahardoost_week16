@@ -26,19 +26,30 @@
   }
   
   .hintPart {
-    color: #CB7087;
+    color: #FFFF;
+
   }
   
   .input {
     position: relative;
     background: transparent;
-    border: 2px solid #5D866C;
+    border: 2px solid #ffd0d0;
     color: #222;
     outline: none;
-    box-shadow     : #222 0px 7px 29px 0px;
+    box-shadow : #222 0px 7px 29px 0px;
 
   }
   
   .input:focus {
     border-color: #b56576;
+  }
+
+  .searchBtn {
+    position: absolute;
+    right: 8px;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+   margin-top: 15px;
   }

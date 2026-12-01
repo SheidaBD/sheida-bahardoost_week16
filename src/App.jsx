@@ -16,10 +16,17 @@ function App() {
 
   const changeHandler = (event) => { setTypeCity(event.target.value);};
 
+  const applySuggestion = () => {
+    if (suggestion) {
+      setTypeCity(suggestion);
+    }
+  };
+
   const handleKeys = (event) => {
     if ((event.key === "Tab" || event.key === "Enter") && suggestion) {
       event.preventDefault();
       setTypeCity(suggestion);
+      applySuggestion();
     }
   };
 
@@ -30,6 +37,7 @@ function App() {
         suggestion={suggestion}
         onChange={changeHandler}
         onKeyDown={handleKeys}
+        onSearchClick={applySuggestion}
       />
     </Layout>
   );

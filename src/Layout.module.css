@@ -3,6 +3,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    background-color: #EEEEEE;
     padding: 20px;
+    background: #ffffff;
+    background: linear-gradient(90deg, rgba(255, 255, 255, 1) 0%, rgba(255, 138, 138, 1) 50%, rgba(84, 67, 67, 1) 100%);
+       
 }
